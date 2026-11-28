@@ -4,3 +4,5 @@
 *.pkg.tar.*
 tools/bbtest/bbtest
 tools/bbtest/*.o
+# libneurosdk2 writes logs/ into the working directory
+logs/
