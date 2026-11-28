@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="HeadPads.qml">HeadPads.qml</file>
+        <file alias="CalibrationPanel.qml">CalibrationPanel.qml</file>
+        <file alias="AlphaDial.qml">AlphaDial.qml</file>
+        <file alias="AlphaTrend.qml">AlphaTrend.qml</file>
+        <file alias="HelpOverlay.qml">HelpOverlay.qml</file>
+        <file alias="chime.wav">chime.wav</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+    </qresource>
+</RCC>

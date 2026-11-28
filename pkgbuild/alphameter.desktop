@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Alpha Meter
+Comment=Alpha brainwave biofeedback for the BrainBit headband
+Exec=alphameter
+Icon=alphameter
+Terminal=false
+Categories=Utility;Science;
+StartupWMClass=alphameter
